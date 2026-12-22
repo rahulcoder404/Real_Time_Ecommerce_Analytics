@@ -1,0 +1,2 @@
+ALTER USER postgres WITH PASSWORD 'Rahul_DB_20045_Mali';
+SELECT * FROM orders;
