@@ -180,3 +180,6 @@ cython_debug/
 .cursorignore
 .cursorindexingignore
 .env
+
+# Exported CSV files
+*_export.csv
